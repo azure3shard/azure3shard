@@ -1,6 +1,6 @@
-### azure3shard here — building small things 👋
+### Sari Dubois here — building small things 👋
 
-Solving small problems well, then moving on to the next one — small and boring on purpose. Based in Bekasi.
+Solving small problems well, then moving on to the next one — small and boring on purpose. Based in Bekasi, Indonesia.
 
 <table>
   <tr>
@@ -13,10 +13,10 @@ Solving small problems well, then moving on to the next one — small and boring
         <li>⚡ Fun fact: I debug faster with music on</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Erlang-4ade80?style=for-the-badge&logo=erlang&logoColor=white" alt="Erlang" />
-        <img src="https://img.shields.io/badge/OTP-4ade80?style=for-the-badge&logoColor=white" alt="OTP" />
-        <img src="https://img.shields.io/badge/Cowboy-4ade80?style=for-the-badge&logoColor=white" alt="Cowboy" />
-        <img src="https://img.shields.io/badge/Ranch-4ade80?style=for-the-badge&logoColor=white" alt="Ranch" />
+        <img src="https://img.shields.io/badge/Erlang-72ddcf?style=for-the-badge&logo=erlang&logoColor=white" alt="Erlang" />
+        <img src="https://img.shields.io/badge/OTP-72ddcf?style=for-the-badge&logoColor=white" alt="OTP" />
+        <img src="https://img.shields.io/badge/Cowboy-72ddcf?style=for-the-badge&logoColor=white" alt="Cowboy" />
+        <img src="https://img.shields.io/badge/Ranch-72ddcf?style=for-the-badge&logoColor=white" alt="Ranch" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -28,15 +28,15 @@ Solving small problems well, then moving on to the next one — small and boring
 
 **Currently**
 
-- 🧑‍💻 pairing on a small fix
-- 📚 rereading the parts I skipped
-- 🍜 noodles as a reward
+- 🎧 one playlist, one long refactor
+- 🎧 focus playlist on repeat
+- 🧠 sketching a design on paper first
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/azure3shard?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/azure3shard"><img src="https://img.shields.io/badge/GitHub-@azure3shard-4ade80?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/azure3shard"><img src="https://img.shields.io/badge/GitHub-@azure3shard-72ddcf?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>If any of my repos helps you, drop a star — it means a lot.</sub>
+<sub>Thanks for visiting — I read every issue and pull request.</sub>
